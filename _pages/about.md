@@ -43,6 +43,11 @@ redirect_from:
 
 ### Conference
 
+- **MobileMER: Runtime-Adaptive Multimodal Expert Routing for Efficient Mobile GUI Control**<br>
+  Yuxiang Zhou, **<u>Jichang Li</u>\***, Xiangxin Zhou, Junlin Xie, Hongbo Gao, Guanbin Li<br>
+  The Fortieth AAAI Conference on Artificial Intelligence, 2027 (AAAI2027)<br>
+  [[Project]](https://george13zyx.github.io/mobilemer/)  
+  
 - **Mobile-Agent-RAG: Driving Smart Multi-Agent Coordination with Contextual Knowledge Empowerment for Long-Horizon Mobile Automation**<br>
   Yuxiang Zhou#, **<u>Jichang Li</u>**#, Yanhao Zhang, Haonan Lu, and Guanbin Li<br>
   The Fortieth AAAI Conference on Artificial Intelligence, 2026 (AAAI2026)<br>
@@ -134,6 +139,15 @@ redirect_from:
 
 ### Preprint
 
+- **One Change at a Time: Compositional Text-to-Image Generation via Counterfactual Interventions**<br>
+  Mingkun Chang, Zhuofu Li, Chengzhuo Tong, Bohan Zeng, Yancheng Li, **<u>Jichang Li</u>**, Guanbin Li<br>
+  [[ArXiv]](https://arxiv.org/abs/2612.01172)
+
+- **RealWeather: Realistic and Scene-Faithful Weather Translation with Driving World Models**<br>
+  Yuwei Ning, Liangzhi Wang, Yi Xiao, Zhenhua Wu, Yun Pang, Mingkun Chang, **<u>Jichang Li</u>**, Guanbin Li<br>
+  [[ArXiv]](https://arxiv.org/abs/2608.02953)
+
+  
 - **Style-Preserving Lip Sync via Audio-Aware Style Reference**<br>
   Weizhi Zhong, **<u>Jichang Li</u>**, Yinqi Cai, Ming Li, Feng Gao, Liang Lin, Guanbin Li<br>
   [[ArXiv]](https://arxiv.org/abs/2408.05412)
