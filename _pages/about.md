@@ -48,6 +48,10 @@ redirect_from:
   The Fortieth AAAI Conference on Artificial Intelligence, 2027 (AAAI2027)<br>
   [[Project]](https://george13zyx.github.io/mobilemer/)[[Code]](https://george13zyx.github.io/mobilemer/assets/mobilemer-code.zip)
 
+- **PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory**<br>
+  Xianhui Lu#\*, Guangyi Deng#, Jinghao Wei#, **<u>Jichang Li</u>\***<br>
+  33rd International Conference on Multimedia Modeling, 2027 (MMM2027)  
+  
   
   
 - **Mobile-Agent-RAG: Driving Smart Multi-Agent Coordination with Contextual Knowledge Empowerment for Long-Horizon Mobile Automation**<br>
