@@ -46,7 +46,9 @@ redirect_from:
 - **MobileMER: Runtime-Adaptive Multimodal Expert Routing for Efficient Mobile GUI Control**<br>
   Yuxiang Zhou, **<u>Jichang Li</u>\***, Xiangxin Zhou, Junlin Xie, Hongbo Gao, Guanbin Li<br>
   The Fortieth AAAI Conference on Artificial Intelligence, 2027 (AAAI2027)<br>
-  [[Project]](https://george13zyx.github.io/mobilemer/)  
+  [[Project]](https://george13zyx.github.io/mobilemer/)[[Code]](https://george13zyx.github.io/mobilemer/assets/mobilemer-code.zip)
+
+  
   
 - **Mobile-Agent-RAG: Driving Smart Multi-Agent Coordination with Contextual Knowledge Empowerment for Long-Horizon Mobile Automation**<br>
   Yuxiang Zhou#, **<u>Jichang Li</u>**#, Yanhao Zhang, Haonan Lu, and Guanbin Li<br>
