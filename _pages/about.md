@@ -50,7 +50,8 @@ redirect_from:
 
 - **PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory**<br>
   Xianhui Lu#\*, Guangyi Deng#, Jinghao Wei#, **<u>Jichang Li</u>\***<br>
-  33rd International Conference on Multimedia Modeling, 2027 (MMM2027)  
+  33rd International Conference on Multimedia Modeling, 2027 (MMM2027, [**Best Paper Session (1 of 5 papers selected)**](https://mmm2027.net/programme.html))<br>
+  [[ArXiv]](https://arxiv.org/abs/2612.14088)  
   
   
   
