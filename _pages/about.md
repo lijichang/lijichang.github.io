@@ -26,7 +26,7 @@ redirect_from:
 
 
 # Experiences
-- **Associate Professor**, Sun Yat-sen University, 2026-2026  
+- **Associate Professor**, Sun Yat-sen University, 2026-present  
 - **Assistant Researcher**, Pengcheng Laboratory, 2024-2026  
 - **Teaching Assistant**, The University of Hong Kong, 2020-2024  
 
