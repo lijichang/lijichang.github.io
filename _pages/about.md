@@ -80,20 +80,26 @@ redirect_from:
   The IEEE Conference on Computer Vision and Pattern Recognition, 2024 (CVPR2024)<br>
   [[PDF]](https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_AlignSAM_Aligning_Segment_Anything_Model_to_Open_Context_via_Reinforcement_CVPR_2024_paper.pdf)[[ArXiv]](https://arxiv.org/abs/2406.00480)[[Supp]](https://openaccess.thecvf.com/content/CVPR2024/supplemental/Huang_AlignSAM_Aligning_Segment_CVPR_2024_supplemental.pdf)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/CVPR2024_AlignSAM.bib)
 
+<!--
 - **FedDiv: Collaborative Noise Filtering for Federated Learning with Noisy Labels**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Hui Cheng, Zicheng Liao, and Yizhou Yu<br>
   The Thirty-Eighth AAAI Conference on Artificial Intelligence, 2024 (AAAI2024)<br>
   [[Official]](https://ojs.aaai.org/index.php/AAAI/article/view/28095)[[ArXiv]](http://arxiv.org/abs/2312.12263)[[PDF]](https://ojs.aaai.org/index.php/AAAI/article/view/28095/28195)[[Full]](https://github.com/lijichang/FLNL-FedDiv/blob/main/full%20paper.pdf)[[Supp]](https://github.com/lijichang/FLNL-FedDiv/blob/main/supp.pdf)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/AAAI2024_FLNL.bib)
+
+
+-->
 
 - **Divide and Adapt: Active Domain Adaptation via Customized Learning**<br>
   Duojun Huang, **<u>Jichang Li</u>**, Weikai Chen, Junshi Huang, Zhenhua Chai, and Guanbin Li<br>
   The IEEE Conference on Computer Vision and Pattern Recognition, 2023 (CVPR2023 **Highlight**)<br>
   [[PDF]](https://openaccess.thecvf.com/content/CVPR2023/papers/Huang_Divide_and_Adapt_Active_Domain_Adaptation_via_Customized_Learning_CVPR_2023_paper.pdf)[[ArXiv]](https://arxiv.org/abs/2307.11618)[[Supp]](https://openaccess.thecvf.com/content/CVPR2023/supplemental/Huang_Divide_and_Adapt_CVPR_2023_supplemental.pdf)[[Code]](https://github.com/starchaser49/DiaNA-CVPR2023)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/CVPR2023_ADA.bib)
 
+<!--
 - **Neighborhood Collective Estimation for Noisy Label Identification and Correction**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Feng Li, and Yizhou Yu<br>
   European Conference on Computer Vision, 2022 (ECCV2022)<br>
   [[Official]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1005_ECCV_2022_paper.php)[[PDF]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136840126.pdf)[[ArXiv]](https://arxiv.org/abs/2208.03207)[[Supp]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136840126-supp.pdf)[[Code]](https://github.com/lijichang/LNL-NCE)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/ECCV2022_LNL_NCE.bib)
+-->
 
 - **Cross-Domain Adaptive Clustering for Semi-Supervised Domain Adaptation**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Yemin Shi, and Yizhou Yu<br>
@@ -134,6 +140,7 @@ redirect_from:
   IEEE Transactions on Image Processing, 2023 (IEEE TIP2023)<br>
   [[Official]](https://ieeexplore.ieee.org/document/10269065)[[PDF]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10269065)[[ArXiv]](https://arxiv.org/abs/2401.11448)[[ResearchGate]](https://www.researchgate.net/publication/374411722_Adaptive_Betweenness_Clustering_for_Semi-Supervised_Domain_Adaptation#fullTextFileContent)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/TIP2023_SSDA.bib)
 
+
 - **Semi-Supervised Deep Coupled Ensemble Learning with Classiﬁcation Landmark Exploration**<br>
   **<u>Jichang Li</u>**, Si Wu, Cheng Liu, Zhiwen Yu, and Hau-San Wong<br>
   IEEE Transactions on Image Processing, 2019 (IEEE TIP2019)<br>
@@ -144,6 +151,7 @@ redirect_from:
   IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2019 (IEEE/ACM TASLP2019)<br>
   [[PDF]](https://ieeexplore.ieee.org/abstract/document/8733064)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/TALSP2019_Relation.bib)
 
+<!--
 ### Preprint
 
 - **One Change at a Time: Compositional Text-to-Image Generation via Counterfactual Interventions**<br>
@@ -159,12 +167,15 @@ redirect_from:
   Weizhi Zhong, **<u>Jichang Li</u>**, Yinqi Cai, Ming Li, Feng Gao, Liang Lin, Guanbin Li<br>
   [[ArXiv]](https://arxiv.org/abs/2408.05412)
 
+
+
 ### PhD Thesis
 
 - **Robust Visual Learning under Imperfection: Navigating Limited Supervision and Label Uncertainty**<br>
   **<u>Jichang Li</u>**<br>
   [[Official]](https://hub.hku.hk/handle/10722/352677)
 
+-->
 
 # Professional Services
 
