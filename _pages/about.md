@@ -45,7 +45,7 @@ redirect_from:
 
 - **MobileMER: Runtime-Adaptive Multimodal Expert Routing for Efficient Mobile GUI Control**<br>
   Yuxiang Zhou, **<u>Jichang Li</u>\***, Xiangxin Zhou, Junlin Xie, Hongbo Gao, Guanbin Li<br>
-  The Fortieth AAAI Conference on Artificial Intelligence, 2027 (AAAI2027)<br>
+  The Forty-first AAAI Conference on Artificial Intelligence, 2027 (AAAI2027)<br>
   [[Project]](https://george13zyx.github.io/mobilemer/)[[Code]](https://george13zyx.github.io/mobilemer/assets/mobilemer-code.zip)
 
 - **PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory**<br>
@@ -80,26 +80,24 @@ redirect_from:
   The IEEE Conference on Computer Vision and Pattern Recognition, 2024 (CVPR2024)<br>
   [[PDF]](https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_AlignSAM_Aligning_Segment_Anything_Model_to_Open_Context_via_Reinforcement_CVPR_2024_paper.pdf)[[ArXiv]](https://arxiv.org/abs/2406.00480)[[Supp]](https://openaccess.thecvf.com/content/CVPR2024/supplemental/Huang_AlignSAM_Aligning_Segment_CVPR_2024_supplemental.pdf)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/CVPR2024_AlignSAM.bib)
 
-<!--
+
 - **FedDiv: Collaborative Noise Filtering for Federated Learning with Noisy Labels**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Hui Cheng, Zicheng Liao, and Yizhou Yu<br>
   The Thirty-Eighth AAAI Conference on Artificial Intelligence, 2024 (AAAI2024)<br>
   [[Official]](https://ojs.aaai.org/index.php/AAAI/article/view/28095)[[ArXiv]](http://arxiv.org/abs/2312.12263)[[PDF]](https://ojs.aaai.org/index.php/AAAI/article/view/28095/28195)[[Full]](https://github.com/lijichang/FLNL-FedDiv/blob/main/full%20paper.pdf)[[Supp]](https://github.com/lijichang/FLNL-FedDiv/blob/main/supp.pdf)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/AAAI2024_FLNL.bib)
 
 
--->
-
 - **Divide and Adapt: Active Domain Adaptation via Customized Learning**<br>
   Duojun Huang, **<u>Jichang Li</u>**, Weikai Chen, Junshi Huang, Zhenhua Chai, and Guanbin Li<br>
   The IEEE Conference on Computer Vision and Pattern Recognition, 2023 (CVPR2023 **Highlight**)<br>
   [[PDF]](https://openaccess.thecvf.com/content/CVPR2023/papers/Huang_Divide_and_Adapt_Active_Domain_Adaptation_via_Customized_Learning_CVPR_2023_paper.pdf)[[ArXiv]](https://arxiv.org/abs/2307.11618)[[Supp]](https://openaccess.thecvf.com/content/CVPR2023/supplemental/Huang_Divide_and_Adapt_CVPR_2023_supplemental.pdf)[[Code]](https://github.com/starchaser49/DiaNA-CVPR2023)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/CVPR2023_ADA.bib)
 
-<!--
+
 - **Neighborhood Collective Estimation for Noisy Label Identification and Correction**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Feng Li, and Yizhou Yu<br>
   European Conference on Computer Vision, 2022 (ECCV2022)<br>
   [[Official]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1005_ECCV_2022_paper.php)[[PDF]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136840126.pdf)[[ArXiv]](https://arxiv.org/abs/2208.03207)[[Supp]](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136840126-supp.pdf)[[Code]](https://github.com/lijichang/LNL-NCE)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/ECCV2022_LNL_NCE.bib)
--->
+
 
 - **Cross-Domain Adaptive Clustering for Semi-Supervised Domain Adaptation**<br>
   **<u>Jichang Li</u>**, Guanbin Li, Yemin Shi, and Yizhou Yu<br>
@@ -151,31 +149,6 @@ redirect_from:
   IEEE/ACM Transactions on Audio, Speech, and Language Processing, 2019 (IEEE/ACM TASLP2019)<br>
   [[PDF]](https://ieeexplore.ieee.org/abstract/document/8733064)[[BibTex]](https://github.com/lijichang/website/blob/main/bibtex/TALSP2019_Relation.bib)
 
-<!--
-### Preprint
-
-- **One Change at a Time: Compositional Text-to-Image Generation via Counterfactual Interventions**<br>
-  Mingkun Chang, Zhuofu Li, Chengzhuo Tong, Bohan Zeng, Yancheng Li, **<u>Jichang Li</u>**, Guanbin Li<br>
-  [[ArXiv]](https://arxiv.org/abs/2612.01172)
-
-- **RealWeather: Realistic and Scene-Faithful Weather Translation with Driving World Models**<br>
-  Yuwei Ning, Liangzhi Wang, Yi Xiao, Zhenhua Wu, Yun Pang, Mingkun Chang, **<u>Jichang Li</u>**, Guanbin Li<br>
-  [[ArXiv]](https://arxiv.org/abs/2608.02953)
-
-  
-- **Style-Preserving Lip Sync via Audio-Aware Style Reference**<br>
-  Weizhi Zhong, **<u>Jichang Li</u>**, Yinqi Cai, Ming Li, Feng Gao, Liang Lin, Guanbin Li<br>
-  [[ArXiv]](https://arxiv.org/abs/2408.05412)
-
-
-
-### PhD Thesis
-
-- **Robust Visual Learning under Imperfection: Navigating Limited Supervision and Label Uncertainty**<br>
-  **<u>Jichang Li</u>**<br>
-  [[Official]](https://hub.hku.hk/handle/10722/352677)
-
--->
 
 # Professional Services
 
